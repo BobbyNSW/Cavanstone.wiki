@@ -11,5 +11,5 @@ This is the place where community member share information/discussion with each 
 *  ## Illegal Parking after the Sign is Gone
 ![Illegal Parking after the Missing Sign](https://github.com/BobbyNSW/Cavanstone/blob/main/Bare%20Pole%20Parking.jpg)
 
-## * Ugly Chinese Advertisement on our wall.
+*  ## Ugly Chinese Advertisement on our wall.
 ![Ugly Chinese Advertisement on our wall.](https://github.com/BobbyNSW/Cavanstone/blob/main/Chinese%20Handyman.jpg)
