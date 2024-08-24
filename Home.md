@@ -8,5 +8,5 @@ This is the place where community member share information/discussion with each 
 *  ## Missing No-Parking Sign
 ![Missing No-Parking Sign](https://github.com/BobbyNSW/Cavanstone/blob/main/Bare%20Pole.jpg)
 
-*  ## Illegal Parking after the Missing Sign
+*  ## Illegal Parking after the Sign is Gone
 ![Illegal Parking after the Missing Sign](https://github.com/BobbyNSW/Cavanstone/blob/main/Bare%20Pole%20Parking.jpg)
