@@ -12,7 +12,7 @@ Strata Plus is behind certain individuals in our community to create extra parki
 
 
 ## What can we do to improve the situation:
-* Attend the Annual General Meeting personally to express your personal opinion and vote for someone who is in the same camp as you!
+* Attend the Annual General Meeting personally to express your personal opinion and vote for someone who you share the same value!
 * Vote to remove Strata Plus as our overall Strata Manager, as it is doing the <B>opposite</b> thing we pay them to do.
 * Don't waste your vote! If you can't attend the meeting for whatever reason, sign a [Proxy Form](https://www.fairtrading.nsw.gov.au/__data/assets/pdf_file/0006/1193874/Strata-proxy-appointment-form.pdf) and delegate your vote to one of your neighbors who you trust and can attend.
 
