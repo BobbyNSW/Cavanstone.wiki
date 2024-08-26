@@ -1,5 +1,7 @@
 # # Do you see a problem in the following images?
 
+If you are as appalled as I am as a member of this great community we called home, please see [this page for recommended solutions and actions.](https://github.com/BobbyNSW/Cavanstone/wiki)
+
 ### Parking on the Lawn
 ![Parking on the lawn](https://github.com/BobbyNSW/Cavanstone/blob/main/CP-1.jpg)
 ![Another Parking on the Lawn](https://github.com/BobbyNSW/Cavanstone/blob/main/CP-2.jpg)
