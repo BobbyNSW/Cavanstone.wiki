@@ -1,4 +1,4 @@
- # Welcome to my page about the Cavanstone!
+ # Cavanstone Community News Bulletin!
 
 ## Observation:
 While I was working to resolve the illegal Chimney problem, I have made the following discoveries:
