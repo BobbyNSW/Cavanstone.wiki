@@ -6,3 +6,4 @@
 ![Parking right around the corner](https://github.com/BobbyNSW/Cavanstone/blob/main/CP-3.jpg)
 ![Friends came too!](https://github.com/BobbyNSW/Cavanstone/blob/main/CP-4.jpg)
 ![Tenants too](https://github.com/BobbyNSW/Cavanstone/blob/main/Blue%20Hyundai.jpg)
+![Body shop?!?](https://github.com/BobbyNSW/Cavanstone/blob/main/Body%20shop%201.jpg)
