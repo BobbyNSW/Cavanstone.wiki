@@ -8,3 +8,6 @@
 
 ## White Mercedes
 ![White Mercedes](https://github.com/BobbyNSW/Cavanstone/blob/main/VC/White%20Merc.jpg)
+
+## Red Lexus
+![Red Lexus](https://github.com/BobbyNSW/Cavanstone/blob/main/CP-3.jpg)
